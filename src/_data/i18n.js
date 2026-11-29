@@ -151,7 +151,7 @@ export default {
         },
         {
           q: "How do I pay?",
-          a: "By M-Pesa or bank transfer, in US dollars, euros or Kenyan shillings. We confirm the total price in writing before you pay. A 50% deposit secures the booking; the balance is due the day before arrival.",
+          a: "By M-Pesa or bank transfer, in US dollars or Kenyan shillings. We confirm the total price in writing before you pay. Stay of less than a month: a 50% advance payment secures the booking; the balance is due the day before arrival. Stay of 30 days or more: an advance payment of 50% of one month secures the booking; each month is then paid in two instalments, 50% at the start of the month and the balance by the 28th.",
         },
         {
           q: "What is the cancellation policy?",
@@ -159,7 +159,7 @@ export default {
         },
         {
           q: "Do you offer long stays?",
-          a: "Yes. From {reduced} nights, the nightly rate is reduced by {discount}%. Contact us on WhatsApp for a tailored quote.",
+          a: "Yes. From {reduced} nights, the nightly rate is reduced by {discount}%. From 6 months, a security deposit applies: half a month for 6 to 11 months, one month from 12 months, returned within 48 hours of departure. Contact us on WhatsApp for a tailored quote.",
         },
       ],
     },
@@ -349,7 +349,7 @@ export default {
         },
         {
           q: "Comment payer ?",
-          a: "Par M-Pesa ou virement bancaire, en dollars, en euros ou en shillings kényans. Nous confirmons le prix total par écrit avant tout paiement. Un acompte de 50 % confirme la réservation ; le solde est réglé la veille de l'arrivée.",
+          a: "Par M-Pesa ou virement bancaire, en dollars ou en shillings kényans. Nous confirmons le prix total par écrit avant tout paiement. Séjour de moins d'un mois : un acompte de 50 % confirme la réservation, le solde est réglé la veille de l'arrivée. Séjour de 30 jours ou plus : un acompte de 50 % d'un mois confirme la réservation, puis chaque mois est réglé en deux fois, 50 % en début de mois et le solde au plus tard le 28.",
         },
         {
           q: "Quelles sont les conditions d'annulation ?",
@@ -357,7 +357,7 @@ export default {
         },
         {
           q: "Proposez-vous des séjours longs ?",
-          a: "Oui. À partir de {reduced} nuits, le tarif à la nuit est réduit de {discount}\u00a0%. Contactez-nous sur WhatsApp pour une proposition sur mesure.",
+          a: "Oui. À partir de {reduced} nuits, le tarif à la nuit est réduit de {discount}\u00a0%. À partir de 6 mois, un dépôt de garantie est demandé : un demi-mois de 6 à 11 mois, un mois à partir de 12 mois, restitué sous 48 h après le départ. Contactez-nous sur WhatsApp pour une proposition sur mesure.",
         },
       ],
     },

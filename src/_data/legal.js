@@ -86,7 +86,7 @@ export default {
 
   // ------------------------------------------------------------------ Conditions de réservation
   terms: {
-    updated: "2026-10-19",
+    updated: "2026-11-29",
     en: {
       title: "Booking terms",
       sections: [
@@ -96,9 +96,10 @@ export default {
         ] },
         { h: "Price and payment", p: [
           "The price shown is a starting nightly rate. The total price confirmed in writing includes cleaning every {cleaning} days. There are no service fees.",
-          "Payment by M-Pesa or bank transfer. From {reduced} nights, the nightly rate is reduced by {discount}%.",
-          "Stay of less than a month: a deposit of 50% of the stay amount is required at booking; the balance is paid no later than the day before arrival.",
-          "Stay of 30 days or more: a deposit of 50% of one month's price is required at booking; each month is then paid in two instalments: 50% at the start of the month, the balance no later than the 28th of the month.",
+          "Payment by M-Pesa or bank transfer, in US dollars or Kenyan shillings. From {reduced} nights, the nightly rate is reduced by {discount}%.",
+          "Stay of less than a month: an advance payment of 50% of the stay amount is required at booking; the balance is paid no later than the day before arrival.",
+          "Stay of 30 days or more: an advance payment of 50% of one month's price is required at booking; each month is then paid in two instalments: 50% at the start of the month, the balance no later than the 28th of the month.",
+          "Stay of 6 months or more: a security deposit is paid before arrival. It equals half of one month's price for a stay of 6 to 11 months, and one month's price from 12 months. It is paid and returned in the same currency (US dollars or Kenyan shillings), within 48 hours of departure, less the cost of any damage recorded. Normal wear and tear is never deducted.",
         ] },
         { h: "Cancellation", p: [
           "More than 72 hours before arrival: free cancellation, full refund.",
@@ -122,9 +123,10 @@ export default {
         ] },
         { h: "Prix et paiement", p: [
           "Le prix affiché est un tarif de départ par nuit. Le prix total confirmé par écrit comprend le ménage tous les {cleaning} jours. Aucun frais de service n'est ajouté.",
-          "Paiement par M-Pesa ou virement bancaire. À partir de {reduced} nuits, le tarif à la nuit est réduit de {discount}\u00a0%.",
+          "Paiement par M-Pesa ou virement bancaire, en dollars ou en shillings kényans. À partir de {reduced} nuits, le tarif à la nuit est réduit de {discount}\u00a0%.",
           "Séjour de moins d'un mois : un acompte de 50 % du montant du séjour est demandé à la réservation ; le solde est réglé au plus tard la veille de l'arrivée.",
           "Séjour de 30 jours ou plus : un acompte de 50 % du prix d'un mois est demandé à la réservation, puis chaque mois est réglé en deux fois : 50 % en début de mois, le solde au plus tard le 28 du mois.",
+          "Séjour de 6 mois ou plus : un dépôt de garantie est versé avant l'arrivée. Il correspond à la moitié du prix d'un mois pour un séjour de 6 à 11 mois, et au prix d'un mois à partir de 12 mois. Il est encaissé et restitué dans la même devise (dollars ou shillings kényans), sous 48 h après le départ, déduction faite des dommages constatés. L'usure normale n'est jamais retenue.",
         ] },
         { h: "Annulation", p: [
           "Plus de 72 heures avant l'arrivée : annulation gratuite, remboursement intégral.",
