@@ -107,6 +107,13 @@ export default {
     // Au-delà de 2 avis sur mobile et de 3 sur ordinateur, ils défilent au doigt ou avec les flèches.
     items: [
       {
+        name: "Pierre-Alain",
+        lang: "en",
+        text: "I can recommend it at all. A small problem when I checked in got fixed immediately, and even better than I expected. Thanks a lot.",
+        textFr: "Je le recommande sans réserve. Un petit problème à mon arrivée a été réglé immédiatement, et encore mieux que je ne l'espérais. Merci beaucoup.",
+        meta: { en: "Stayed 2 nights · Nov. 2026", fr: "Séjour de 2 nuits · nov. 2026" },
+      },
+      {
         name: "Tom",
         lang: "en",
         text: "Convenient location.",
