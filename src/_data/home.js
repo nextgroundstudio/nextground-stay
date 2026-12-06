@@ -107,6 +107,13 @@ export default {
     // Au-delà de 2 avis sur mobile et de 3 sur ordinateur, ils défilent au doigt ou avec les flèches.
     items: [
       {
+        name: "Olatunji",
+        lang: "en",
+        text: "Nice place, enjoyed and very friendly assistance.",
+        textFr: "Un endroit agréable, un séjour apprécié et un accompagnement très chaleureux.",
+        meta: { en: "Stayed 3 nights · Dec. 2026", fr: "Séjour de 3 nuits · déc. 2026" },
+      },
+      {
         name: "Pierre-Alain",
         lang: "en",
         text: "I can recommend it at all. A small problem when I checked in got fixed immediately, and even better than I expected. Thanks a lot.",
