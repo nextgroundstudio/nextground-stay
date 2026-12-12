@@ -107,6 +107,13 @@ export default {
     // Au-delà de 2 avis sur mobile et de 3 sur ordinateur, ils défilent au doigt ou avec les flèches.
     items: [
       {
+        name: "Oleg",
+        lang: "en",
+        text: "This was my first time visiting Nairobi, and I couldn\u2019t have made a better choice when it came to accommodation. I had an amazing stay! The apartment was exactly as described, everything was as expected, and the amenities were excellent. Highly recommended to anyone visiting Nairobi. I would happily stay here again!",
+        textFr: "C'était ma première visite à Nairobi, et je n'aurais pas pu mieux choisir mon logement. Un séjour formidable ! L'appartement était exactement conforme à la description, tout était comme prévu et les équipements excellents. Je le recommande vivement à toute personne de passage à Nairobi. J'y reviendrai avec plaisir !",
+        meta: { en: "Stayed 4 nights · Dec. 2026", fr: "Séjour de 4 nuits · déc. 2026" },
+      },
+      {
         name: "Olatunji",
         lang: "en",
         text: "Nice place, enjoyed and very friendly assistance.",
