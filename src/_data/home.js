@@ -107,6 +107,13 @@ export default {
     // Au-delà de 2 avis sur mobile et de 3 sur ordinateur, ils défilent au doigt ou avec les flèches.
     items: [
       {
+        name: "Jeremy",
+        lang: "en",
+        text: "We had a wonderful stay! The location was excellent, with social spots, restaurants and food options all within easy walking distance. Quick delivery times made everything even more convenient. The views were absolutely amazing and really added to the experience. Overall, a great place to stay, and I would happily recommend it to anyone looking for comfort, convenience and beautiful views!",
+        textFr: "Un séjour formidable ! L'emplacement est excellent : bars, restaurants et adresses pour manger, tout est accessible à pied. Les livraisons rapides rendent tout encore plus pratique. La vue est absolument magnifique et ajoute beaucoup à l'expérience. En somme, un très bon endroit, que je recommande volontiers à tous ceux qui cherchent le confort, l'aspect pratique et une belle vue !",
+        meta: { en: "Stayed 6 nights · Dec. 2026", fr: "Séjour de 6 nuits · déc. 2026" },
+      },
+      {
         name: "Oleg",
         lang: "en",
         text: "This was my first time visiting Nairobi, and I couldn\u2019t have made a better choice when it came to accommodation. I had an amazing stay! The apartment was exactly as described, everything was as expected, and the amenities were excellent. Highly recommended to anyone visiting Nairobi. I would happily stay here again!",
